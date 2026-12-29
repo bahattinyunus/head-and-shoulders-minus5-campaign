@@ -1,8 +1,5 @@
 # 🧊 Project-Minus5: Head & Shoulders Buzlu Mentol Ferahlığı — 360° Talkability, Deneyim ve Marka İnşa Mimarisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![P&G Brand Building Framework](https://img.shields.io/badge/Framework-P%26G%20WHO%20%2F%20WHAT%20%2F%20HOW%20%2F%20SUCCESS-0072CE?style=for-the-badge)
 ![Target Audience](https://img.shields.io/badge/Target-Gen--Z%20(18--24)-00E5FF?style=for-the-badge)
 ![Core Sensation](https://img.shields.io/badge/Ferahlık%20Hissi--5°C%20Cool--Down-00B4D8?style=for-the-badge)
